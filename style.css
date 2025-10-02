@@ -1,0 +1,83 @@
+/* p{
+    color: red;
+} */
+ /* .text {
+    color: grey;
+ }
+ #text {
+    color:purple;
+ }
+ .konten {
+    color: black;
+    width: 100px;
+    height: 100px;
+    background-color: red;
+    border: 1px solid black;
+    padding-right: 10px;
+    margin: 10px;
+ } */
+/* 
+ .Judul {
+    color: rgb(35, 35, 167);
+    margin-bottom: 20px;
+ }
+.Gambar {
+    width: 500px;
+    height: 300px;
+    margin-bottom: 25px;
+}
+.Isi {
+    color: rgb(0, 0, 0);
+    width: 1000px;
+    margin: ; 
+    height: 1000px;
+}
+
+.tombol {
+    background-color: rgb(255, 0, 0);
+    color: rgb(255, 255, 255);
+    width: 100px;
+    height: 50px;
+} */
+
+html{
+    height: 500%;
+}
+
+/* .box1 {
+    position: fixed;
+    top: 0px;
+    right: 0px;
+    left: 50px;
+    background-color: rgb(164, 26, 26);
+    width: 100px;
+    height: 100px;
+    margin: 20px;
+}
+.box2 {
+    background-color: rgb(37, 170, 60);
+    width: 100px;
+    height: 100px;
+    margin: 20px;
+} */
+
+.container{
+    position: relative;
+    height: 1000px;
+    width: 1000px;
+    background-color: rgb(123, 97, 219);
+}
+
+.box{
+    border-radius: 5%;
+    border: 3px solid black;
+    position: absolute;
+    top: 0px;
+    right: 0px;
+    height: 400px;
+    width: 400px;
+    background-color: rgb(255, 0, 0);
+}
+.text{
+    float: left;
+}
